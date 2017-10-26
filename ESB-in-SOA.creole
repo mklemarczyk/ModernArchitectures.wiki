@@ -1,0 +1,5 @@
+= ESB in SOA =
+
+== NO DOT DO THIS! ==
+
+{{https://upload.wikimedia.org/wikipedia/commons/b/b7/BPM_Workflow_Service_Pattern.png|BPM Service Pattern}}
