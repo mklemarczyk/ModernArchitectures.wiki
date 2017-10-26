@@ -3,12 +3,19 @@
 Modern architectures:
 * Data driven development ~ Business First + Behavior driven development
 ** Port and Adapters ~ Onion Architecture ~ [ Clean Architecture - Rich domain model ]
-*** Microservices
+*** Micro-services
+
+Architecture usage:
+* Micro projects - Monolith
+* Small projects - Data driven development
+* Medium projects - Port and Adapters
+* Big projects - Micro-services
 
 Dictionary:
 * DTO - Data transfer object
 * DAO - Data Access Object
 * Repository - 
+* Bundled Context - 
 * MVC - Model-View-Controller
 * MVP - 
 * MVVM - Model–view–viewmodel
