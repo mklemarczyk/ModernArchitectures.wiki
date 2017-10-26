@@ -3,7 +3,7 @@
 Modern architectures:
 * Data driven development ~ Business First + Behavior driven development
 ** Port and Adapters ~ Onion Architecture ~ [ Clean Architecture - Rich domain model ]
-*** Micro-services (Requires continuous deployment?, ecosystem around micro-services?)
+*** Micro-services (Requires continuous deployment?, ecosystem around micro-services?) ~ SOA
 
 Architecture usage:
 * Micro projects - Monolith
