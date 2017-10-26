@@ -24,3 +24,5 @@ Dictionary:
 * Rich domain model - Model that contains business logic
 * Anemic domain model - Contains only data fields
 * Domain model - Model that represents business info, instead of 
+* SOA - Service-oriented architecture
+* MSA - 
