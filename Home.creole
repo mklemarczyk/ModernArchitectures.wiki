@@ -1,4 +1,4 @@
-Welcome to the ModernArchitectures wiki!
+= Welcome to the ModernArchitectures wiki! =
 
 Modern architectures:
 * Data driven development ~ Business First + Behavior driven development
