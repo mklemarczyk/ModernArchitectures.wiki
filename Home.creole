@@ -1,4 +1,18 @@
 Welcome to the ModernArchitectures wiki!
 
+Modern architectures:
 * Data driven development ~ Business First + Behavior driven development
 ** Port and Adapters ~ Onion Architecture ~ [ Clean Architecture - Rich domain model ]
+
+Dictionary:
+* DTO - Data transfer object
+* DAO - Data Access Object
+* Repository - 
+* MVC - Model-View-Controller
+* MVP - 
+* MVVM - Model–view–viewmodel
+* DDD - Data driven development
+* BDD - Behavior driven development
+* Rich domain model - Model that contains business logic
+* Anemic domain model - Contains only data fields
+* Domain model - Model that represents business info, instead of 
